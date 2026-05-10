@@ -1,0 +1,41 @@
+======================================
+      0/1 KNAPSACK DP RESULT
+======================================
+
+Input Items (Weight, Value):
+
+Item 1 -> (1, 1)
+Item 2 -> (3, 4)
+Item 3 -> (4, 5)
+Item 4 -> (5, 7)
+
+--------------------------------------
+
+Knapsack Capacity: 7
+
+--------------------------------------
+
+DP Table (Tabulation Form):
+
+0   0   0   0   0   0   0   0
+0   1   1   1   1   1   1   1
+0   1   1   4   5   5   5   5
+0   1   1   4   5   6   6   9
+0   1   1   4   5   7   8   9
+
+--------------------------------------
+
+Selected Items (Optimal Solution):
+
+Item 2 -> (3, 4)
+Item 3 -> (4, 5)
+
+--------------------------------------
+
+Total Weight: 7
+Maximum Value: 9
+
+======================================
+Time Complexity: O(n × W)
+Strategy: Dynamic Programming (Optimal Substructure + Overlapping Subproblems)
+======================================

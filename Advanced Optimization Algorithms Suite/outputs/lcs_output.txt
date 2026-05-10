@@ -1,0 +1,33 @@
+======================================
+ LONGEST COMMON SUBSEQUENCE RESULT
+======================================
+
+Input Strings:
+
+String 1: AGGTAB
+String 2: GXTXAYB
+
+--------------------------------------
+
+DP Table:
+
+0 0 0 0 0 0 0
+0 0 0 0 1 1 1
+0 1 1 1 1 1 1
+0 1 1 1 1 2 2
+0 1 1 2 2 2 2
+0 1 1 2 2 3 3
+0 1 2 2 3 3 4
+
+--------------------------------------
+
+Length of LCS: 4
+
+--------------------------------------
+
+LCS String: GTAB
+
+======================================
+Time Complexity: O(m × n)
+Strategy: Dynamic Programming (Optimal Substructure + Overlapping Subproblems)
+======================================

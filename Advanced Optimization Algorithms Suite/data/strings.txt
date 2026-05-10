@@ -1,0 +1,6 @@
+# Format:
+# First line: String 1
+# Second line: String 2
+
+AGGTAB
+GXTXAYB

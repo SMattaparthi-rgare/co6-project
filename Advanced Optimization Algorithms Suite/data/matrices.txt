@@ -1,0 +1,6 @@
+# Format:
+# First line: number of matrices (n)
+# Second line: dimensions array of size (n+1)
+
+4
+10 20 30 40 30
